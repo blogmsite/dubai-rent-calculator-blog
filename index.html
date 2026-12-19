@@ -7,6 +7,19 @@
 <link rel="icon" href="data:,">
 <title>Dubai Rent Calculator — RERA, Ejari &amp; Rent vs Buy</title>
 <meta name="description" content="Check a Dubai rent increase against the RERA 0–20% bands and 90-day notice rule, compare rent vs buy with the JVC worked example, and generate a renewal reply letter.">
+<link rel="canonical" href="https://blogmsite.github.io/dubai-rent-calculator-blog/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Dubai Rent Calculator">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dubai Rent Calculator">
+<meta property="og:title" content="Dubai Rent Calculator — RERA, Ejari &amp; Rent vs Buy">
+<meta property="og:description" content="Check a Dubai rent increase against the RERA 0–20% bands and 90-day notice rule, compare rent vs buy, and generate a renewal reply letter.">
+<meta property="og:url" content="https://blogmsite.github.io/dubai-rent-calculator-blog/">
+<meta property="og:image" content="https://blogmsite.github.io/dubai-rent-calculator-blog/assets/hero-dubai-marina.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://blogmsite.github.io/dubai-rent-calculator-blog/#website", "url": "https://blogmsite.github.io/dubai-rent-calculator-blog/", "name": "Dubai Rent Calculator", "description": "RERA rent-increase checker, rent-vs-buy maths and renewal letters for Dubai tenants.", "inLanguage": "en"}, {"@type": "WebApplication", "@id": "https://blogmsite.github.io/dubai-rent-calculator-blog/#calculator", "url": "https://blogmsite.github.io/dubai-rent-calculator-blog/", "name": "Dubai Rent Calculator — RERA increase checker", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "AED"}, "isPartOf": {"@id": "https://blogmsite.github.io/dubai-rent-calculator-blog/#website"}}, {"@type": "FAQPage", "@id": "https://blogmsite.github.io/dubai-rent-calculator-blog/#faq", "mainEntity": [{"@type": "Question", "name": "How much can my landlord increase my rent in Dubai?", "acceptedAnswer": {"@type": "Answer", "text": "Under Decree 43/2013 the permitted increase is one of five bands — 0%, 5%, 10%, 15% or 20% — set by how far your rent sits below the Smart Rental Index average for similar property. There is no permitted increase above 20%."}}, {"@type": "Question", "name": "How much notice must a Dubai landlord give for a rent increase?", "acceptedAnswer": {"@type": "Answer", "text": "A rent increase at renewal needs 90 days' notice. If you were told later than that, the increase is a red flag and you can use the short-notice renewal letter on this page before agreeing to a new rent."}}, {"@type": "Question", "name": "What is the Smart Rental Index?", "acceptedAnswer": {"@type": "Answer", "text": "The Dubai Land Department launched the Smart Rental Index in January 2025. It sets the average rent for similar property that your permitted RERA band is measured against, which is why older RERA guides can now be out of date."}}, {"@type": "Question", "name": "Where do I check my exact permitted rent increase?", "acceptedAnswer": {"@type": "Answer", "text": "Check your building's figure in the official Dubai Land Department Smart Rental Index calculator. This page tests a proposed increase against the published bands and notice rule, but it does not invent building-level rents."}}, {"@type": "Question", "name": "Is it cheaper to rent or buy in Dubai?", "acceptedAnswer": {"@type": "Answer", "text": "In the published JVC worked example on this page, rent is AED 55,000 a year against a mortgage of AED 3,333 a month, with a break-even of 3–6 years and about 28% of the price needed in cash upfront (MortgageCompare, updated 2 Nov 2026)."}}]}]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -72,8 +85,9 @@ input[type=range]{padding:0}
 </head>
 <body>
 
+<nav aria-label="Main" style="background:var(--navy);padding:10px 0"><div class="wrap" style="display:flex;gap:16px;flex-wrap:wrap;font-weight:700;font-size:14px"><a href="./" style="color:#fff;text-decoration:none">Dubai Rent Calculator</a><a href="#calculators" style="color:#fff">Calculators</a><a href="#letters" style="color:#fff">Renewal letters</a><a href="#ejari" style="color:#fff">Ejari steps</a><a href="#guides" style="color:#fff">Guides</a><a href="#faq" style="color:#fff">FAQ</a><a href="about.html" style="color:#fff">About</a><a href="contact.html" style="color:#fff">Contact</a><a href="privacy.html" style="color:#fff">Privacy</a></div></nav>
 <header class="hero">
-  <img src="assets/hero-dubai-marina.jpg" alt="Dubai Marina residential towers in the evening">
+  <img src="assets/hero-dubai-marina.jpg" fetchpriority="high" alt="Dubai Marina residential towers in the evening">
   <div class="hero-text"><div class="wrap" style="width:100%">
     <span class="pill">Dubai tenant toolkit · Research 6 Nov 2026</span>
     <h1>Can your landlord raise your rent? Check it before you sign.</h1>
@@ -89,8 +103,9 @@ input[type=range]{padding:0}
     <div class="stat"><b>3–6 years</b><span>Published break-even for buying vs renting in the JVC worked example below. <em>Source: MortgageCompare, updated 2 Nov 2026.</em></span></div>
   </div>
 
-  <!-- CALCULATORS -->
-  <section aria-labelledby="calc-h">
+  <section aria-labelledby="quick-h"><div class="card"><h2 id="quick-h" style="font-size:24px;margin-bottom:8px">Quick answer: can your landlord raise your rent?</h2><p style="margin:0">Yes, but only within the RERA bands of 0%, 5%, 10%, 15% or 20% under Decree 43/2013, set by how far your rent sits below the Smart Rental Index average — and only with 90 days' notice at renewal. Check the proposed increase below, then confirm your exact band in the official Dubai Land Department calculator before signing.</p></div></section>
+<!-- CALCULATORS -->
+  <section id="calculators" aria-labelledby="calc-h">
     <h2 id="calc-h" style="font-size:30px;margin-bottom:6px">The calculators</h2>
     <p style="color:var(--muted);max-width:720px">Two tools, no sign-up. The checker tests a proposed increase against the rules this site can verify from its sources. For your exact permitted band, you still need your building's figure from the official Dubai Land Department Smart Rental Index — this page does not invent building-level rents.</p>
 
@@ -148,7 +163,7 @@ input[type=range]{padding:0}
 
   <!-- TEMPLATES -->
   <section aria-labelledby="tpl-h">
-    <h2 id="tpl-h" style="font-size:30px;margin-bottom:6px">Renewal reply letters</h2>
+    <span id="letters"></span><h2 id="tpl-h" style="font-size:30px;margin-bottom:6px">Renewal reply letters</h2>
     <p style="color:var(--muted);max-width:720px">Fill in your details and the letter updates itself. Copy it or download it as a text file — nothing is sent anywhere by this page.</p>
     <div class="card">
       <div class="grid2">
@@ -180,7 +195,7 @@ input[type=range]{padding:0}
   <section aria-labelledby="ej-h">
     <div class="grid2">
       <div class="card">
-        <h2 id="ej-h" style="font-size:24px;margin-bottom:10px">Ejari renewal, step by step</h2>
+        <span id="ejari"></span><h2 id="ej-h" style="font-size:24px;margin-bottom:10px">Ejari renewal, step by step</h2>
         <ol class="steps">
           <li><b>Check the increase first.</b> Run the checker above and confirm your permitted band in the official DLD Smart Rental Index before you agree to any new rent.</li>
           <li><b>Count the notice.</b> An increase needs 90 days' notice. If you were told later than that, use the short-notice letter above.</li>
@@ -201,7 +216,7 @@ input[type=range]{padding:0}
 
   <!-- GUIDES -->
   <section aria-labelledby="g-h">
-    <h2 id="g-h" style="font-size:30px;margin-bottom:14px">Guides</h2>
+    <span id="guides"></span><h2 id="g-h" style="font-size:30px;margin-bottom:14px">Guides</h2>
     <details open>
       <summary>How the RERA increase actually works</summary>
       <p>Your landlord cannot simply pick a number. The increase is capped by Decree 43/2013 into five bands — 0%, 5%, 10%, 15% and 20% — based on how far your rent sits below the Smart Rental Index average for similar property. The further below the average you are, the higher the permitted band; if you are already at or near the average, the permitted increase can be 0%. Two protections matter most in practice: the 20% ceiling, and the 90-day notice rule. If either is breached, you have grounds to push back before signing — use the letters above.</p>
@@ -219,7 +234,14 @@ input[type=range]{padding:0}
     </details>
   </section>
 
-  <section>
+  <section id="faq" aria-labelledby="faq-h"><h2 id="faq-h" style="font-size:30px;margin-bottom:14px">Frequently asked questions</h2><div class="card">
+<h3 style="font-size:19px;margin:0 0 6px">How much can my landlord increase my rent in Dubai?</h3><p>Under Decree 43/2013 the permitted increase is one of five bands — 0%, 5%, 10%, 15% or 20% — set by how far your rent sits below the Smart Rental Index average for similar property. There is no permitted increase above 20%.</p>
+<h3 style="font-size:19px;margin:16px 0 6px">How much notice must a Dubai landlord give for a rent increase?</h3><p>A rent increase at renewal needs 90 days' notice. If you were told later than that, the increase is a red flag and you can use the <a href="#letters">short-notice renewal letter</a> on this page before agreeing to a new rent.</p>
+<h3 style="font-size:19px;margin:16px 0 6px">What is the Smart Rental Index?</h3><p>The Dubai Land Department launched the Smart Rental Index in January 2025. It sets the average rent for similar property that your permitted RERA band is measured against, which is why older RERA guides can now be out of date.</p>
+<h3 style="font-size:19px;margin:16px 0 6px">Where do I check my exact permitted rent increase?</h3><p>Check your building's figure in the official Dubai Land Department Smart Rental Index calculator. This page tests a proposed increase against the published bands and notice rule, but it does not invent building-level rents.</p>
+<h3 style="font-size:19px;margin:16px 0 6px">Is it cheaper to rent or buy in Dubai?</h3><p style="margin-bottom:0">In the published JVC worked example on this page, rent is AED 55,000 a year against a mortgage of AED 3,333 a month, with a break-even of 3–6 years and about 28% of the price needed in cash upfront (MortgageCompare, updated 2 Nov 2026).</p>
+</div></section>
+<section>
     <div class="card">
       <h2 style="font-size:22px;margin-bottom:8px">Sources</h2>
       <ul style="margin:0;padding-left:18px">
@@ -235,7 +257,7 @@ input[type=range]{padding:0}
 
 <footer><div class="wrap">
   <p style="margin:0"><b>Dubai Rent Calculator</b> — RERA checker, rent-vs-buy maths and renewal letters for Dubai tenants.</p>
-  <p class="small">General information only, not legal or financial advice. Always confirm your permitted increase in the official Dubai Land Department Smart Rental Index calculator. Research snapshot: 6 November 2026.</p>
+  <p class="small">General information only, not legal or financial advice. Always confirm your permitted increase in the official Dubai Land Department Smart Rental Index calculator. Research snapshot: 6 November 2026.</p><p class="small"><a href="about.html">About</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy Policy</a> · <a href="#faq">FAQ</a></p>
 </div></footer>
 
 <script>
